@@ -41,7 +41,7 @@ AI랑 같이 만들었든 한 줄씩 직접 짰든, **쓰는 분 입장에서 �
 
 | 프로젝트 | 상태 | 라이선스 | 한 줄 소개 |
 | --- | --- | --- | --- |
-| **[MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)** | 공개 중 `v1.0.0` | `BlueOak-1.0.0` | 광고를 조용히 재우는 OBS 방송용 브라우저 |
+| **[MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)** | 공개 중 `v1.1.1` | `BlueOak-1.0.0 OR GPL-2.0-or-later` | 광고를 조용히 재우는 OBS 방송용 브라우저 |
 | **[Bitgaram WebDeck](https://github.com/Bitgaram-vtuber/Bitgaram-Webdeck)** | 공개 중 `v1.0` | `0BSD` | 폰·태블릿을 방송 리모컨으로 쓰는 무료 스트림덱 |
 | **[chzzk-donation-card](https://github.com/Bitgaram-vtuber/chzzk-donation-card)** | 공개 중 `v1.1.3` | `MIT` | 가볍게 떼어 쓰는 치지직 후원 알림 카드 디자인 |
 | **[띄움 (ttiwoom)](https://github.com/Bitgaram-vtuber/ttiwoom)** | 개발 중 | `0BSD` | 치지직 · 포그덴 채팅을 한 화면에 띄우는 도구 |
@@ -51,15 +51,15 @@ AI랑 같이 만들었든 한 줄씩 직접 짰든, **쓰는 분 입장에서 �
 ---
 
 ### 🔇 [MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)
-`공개 중 (v1.0.0)` · `BlueOak-1.0.0 License` · `OBS 33.x 광고 차단 브라우저`
+`공개 중 (v1.1.1)` · `BlueOak-1.0.0 OR GPL-2.0-or-later` · `OBS 33.x 광고 차단 브라우저`
 
 방송 프로그램(OBS)의 기본 웹 화면에는 광고 차단기를 깔 수 없어서, 웹페이지 띄우다 광고가 갑자기 뜨면 정말 아찔하잖아요. 2016년부터 꾸준히 나온 요청인데도 일반 사이트 광고를 두루 막아 주는 OBS용 도구가 사실상 없더라고요. 그래서 Windows에 이미 들어 있는 **Edge 화면 기능**에 **광고 차단 엔진**을 붙여 **기다리다 지쳐 직접 만든** 플러그인이에요.
 
-- **진짜 가볍고 빨라요:** 무거운 브라우저를 통째로 넣지 않아서 **압축파일 약 `3.3 MB` / 간편 설치 파일 약 `4.2 MB`**밖에 안 해요. *(NVIDIA · AMD · Intel 그래픽카드 모두 OK!)*
-- **광고가 뜨기도 전에 미리 컷:** 국내 사이트와 YouTube를 아우르는 **`filterslists-KO Unified`**, **`EasyList` · `EasyPrivacy`**가 기본으로 들어 있고, **`crackle` 연동 치지직 프리롤/미드롤 광고 제거**(경량 `@match` 유저스크립트 로더, 토글 ON/OFF 가능)까지 지원해요. *(목록 불러오는 시간도 `80.1 ms → 6.1 ms`로 줄였어요!)*
-- **한 곳에서 편하게 관리 & 차단 통계:** 상단 **`도구 → MuteAd 설정...`** 전용 창에서 필터·예외 사이트(URL 자동 추출)·**누적/오늘/사이트 TOP 10 통계**를 한 번에 관리하고, **`상호작용 (한글 지원)`** 창으로 `한/영` 전환까지 깔끔하게 쓸 수 있어요.
+- **진짜 가볍고 빨라요:** 무거운 브라우저를 통째로 넣지 않아서 **압축파일 약 `3.5 MB` / 간편 설치 파일 약 `4.4 MB`**밖에 안 해요. *(NVIDIA · AMD · Intel 그래픽카드 모두 OK!)*
+- **광고가 뜨기도 전에 미리 컷:** 국내 사이트와 YouTube를 아우르는 **`filterslists-KO Unified`**, **`EasyList` · `EasyPrivacy`**가 기본으로 들어 있고, **`crackle` 연동 치지직 프리롤/미드롤 광고 제거**(경량 `@match` 유저스크립트 로더, 토글 ON/OFF 가능)까지 지원해요. *(목록 캐시 복원도 Linux 기준 **`6.1 ms`**, Windows OBS 33.0.3 실측 **`9 ms`**!)*
+- **한 곳에서 편하게 관리 & 필터 스토어:** 상단 **`도구 → MuteAd 설정...`** 전용 다크 UI 창에서 **무서버 필터 스토어(원클릭 설치)** · 예외 사이트(URL 자동 추출) · **누적/오늘/사이트 TOP 10 통계**를 한 번에 관리하고, **`상호작용 (한글 지원)`** 창으로 `한/영` 전환까지 깔끔하게 쓸 수 있어요.
 - **안 쓸 땐 절전, 소리도 알아서 정리:** 화면에 안 보이면 알아서 쉬고, 여러 창을 켜도 소리가 겹쳐 울리지 않게 정리해 줘요. 따로 음량을 조절하고 싶을 때만 **`독립 오디오 사용` 체크박스 1개**만 켜면 끝!
-- **쉬운 설치·삭제 & 부담 없는 `BlueOak-1.0.0`:** **`MuteAd-windows-x64-setup.exe`** 간편 설치 프로그램(포터블 유저용 **`Uninstall-MuteAd.bat`** 포함)과 한국어·영어 UI/설명서를 모두 준비했어요.
+- **쉬운 설치·삭제 & 이중 라이선스:** **`MuteAd-windows-x64-setup.exe`** 간편 설치 프로그램(포터블 유저용 **`Uninstall-MuteAd.bat`** 포함)과 한국어·영어 UI/설명서를 모두 준비했고, OBS(`libobs`, `GPL-2.0+`) 호환을 정확히 지키기 위해 **`BlueOak-1.0.0 OR GPL-2.0-or-later`** 이중 라이선스로 공개했어요.
 - **[⬇️ 간편 설치 파일 다운로드 (`MuteAd-windows-x64-setup.exe`)](https://github.com/Bitgaram-vtuber/obs-mutead-browser/releases/latest/download/MuteAd-windows-x64-setup.exe)** · [포터블 (`MuteAd-windows-x64.zip`)](https://github.com/Bitgaram-vtuber/obs-mutead-browser/releases/latest/download/MuteAd-windows-x64.zip) · [릴리스 노트](https://github.com/Bitgaram-vtuber/obs-mutead-browser/releases/latest)
 
 ---
@@ -132,7 +132,7 @@ AI랑 같이 만들었든 한 줄씩 직접 짰든, **쓰는 분 입장에서 �
 3. **돈 걱정 없이 열려 있게 만듭니다.**
    좋은 도구는 최대한 많은 분이 부담 없이 써야 한다고 생각해서 무료 공개를 기본으로 잡았습니다.
 4. **쓸데없는 장벽은 안 세웁니다.**
-   가능한 한 **`0BSD` · `MIT`처럼 가장 자유로운 라이선스**를 고르고, 많은 시간과 고생이 들어간 프로젝트에는 읽기 쉽고 따뜻한 **`BlueOak-1.0.0`**으로 최소한의 출처와 가치만 함께 챙깁니다.
+   가능한 한 **`0BSD` · `MIT`처럼 가장 자유로운 라이선스**를 고르고, 많은 시간과 고생이 들어간 프로젝트에는 읽기 쉽고 따뜻한 **`BlueOak-1.0.0`**을 기본으로 두되, OBS(`libobs`, `GPL-2.0+`)와 결합되는 경우엔 **`GPL-2.0-or-later`**까지 함께 열어 조건을 정확히 지킵니다.
 5. **모르는 건 솔직하게 인정하고 끝까지 고칩니다.**
    실수를 감추거나 얼버무리지 않고 바로 인정한 다음, 더 나은 쪽으로 계속 고쳐 나가겠습니다.
 
