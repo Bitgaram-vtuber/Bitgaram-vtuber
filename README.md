@@ -41,7 +41,8 @@ AI랑 같이 만들었든 한 줄씩 직접 짰든, **쓰는 분 입장에서 �
 
 | 프로젝트 | 상태 | 라이선스 | 한 줄 소개 |
 | --- | --- | --- | --- |
-| **[MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)** | 공개 중 `v1.1.1` | `BlueOak-1.0.0 OR GPL-2.0-or-later` | 광고를 조용히 재우는 OBS 방송용 브라우저 |
+| **[MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)** | 공개 중 `v1.2.2` | `BlueOak-1.0.0 OR GPL-2.0-or-later` | 광고를 조용히 재우는 OBS 방송용 브라우저 |
+| **[OpenMultistream](https://github.com/Bitgaram-vtuber/open-multistream)** | 개발 중 | `GPL-2.0` | 16개 플랫폼·자동 동시 시작/종료 OBS 다중 송출 플러그인 |
 | **[Bitgaram WebDeck](https://github.com/Bitgaram-vtuber/Bitgaram-Webdeck)** | 공개 중 `v1.0` | `0BSD` | 폰·태블릿을 방송 리모컨으로 쓰는 무료 스트림덱 |
 | **[chzzk-donation-card](https://github.com/Bitgaram-vtuber/chzzk-donation-card)** | 공개 중 `v1.1.3` | `MIT` | 가볍게 떼어 쓰는 치지직 후원 알림 카드 디자인 |
 | **[띄움 (ttiwoom)](https://github.com/Bitgaram-vtuber/ttiwoom)** | 개발 중 | `0BSD` | 치지직 · 포그덴 채팅을 한 화면에 띄우는 도구 |
@@ -51,16 +52,29 @@ AI랑 같이 만들었든 한 줄씩 직접 짰든, **쓰는 분 입장에서 �
 ---
 
 ### 🔇 [MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)
-`공개 중 (v1.1.1)` · `BlueOak-1.0.0 OR GPL-2.0-or-later` · `OBS 33.x 광고 차단 브라우저`
+`공개 중 (v1.2.2)` · `BlueOak-1.0.0 OR GPL-2.0-or-later` · `OBS 33.x 광고 차단 브라우저`
 
 방송 프로그램(OBS)의 기본 웹 화면에는 광고 차단기를 깔 수 없어서, 웹페이지 띄우다 광고가 갑자기 뜨면 정말 아찔하잖아요. 2016년부터 꾸준히 나온 요청인데도 일반 사이트 광고를 두루 막아 주는 OBS용 도구가 사실상 없더라고요. 그래서 Windows에 이미 들어 있는 **Edge 화면 기능**에 **광고 차단 엔진**을 붙여 **기다리다 지쳐 직접 만든** 플러그인이에요.
 
-- **진짜 가볍고 빨라요:** 무거운 브라우저를 통째로 넣지 않아서 **압축파일 약 `3.5 MB` / 간편 설치 파일 약 `4.4 MB`**밖에 안 해요. *(NVIDIA · AMD · Intel 그래픽카드 모두 OK!)*
+- **진짜 가볍고 빨라요:** 무거운 브라우저를 통째로 넣지 않아서 **압축파일 약 `3.6 MB` / 간편 설치 파일 약 `4.4 MB`**밖에 안 해요. *(NVIDIA · AMD · Intel 그래픽카드 모두 OK!)*
 - **광고가 뜨기도 전에 미리 컷:** 국내 사이트와 YouTube를 아우르는 **`filterslists-KO Unified`**, **`EasyList` · `EasyPrivacy`**가 기본으로 들어 있고, **`crackle` 연동 치지직 프리롤/미드롤 광고 제거**(경량 `@match` 유저스크립트 로더, 토글 ON/OFF 가능)까지 지원해요. *(목록 캐시 복원도 Linux 기준 **`6.1 ms`**, Windows OBS 33.0.3 실측 **`9 ms`**!)*
-- **한 곳에서 편하게 관리 & 필터 스토어:** 상단 **`도구 → MuteAd 설정...`** 전용 다크 UI 창에서 **무서버 필터 스토어(원클릭 설치)** · 예외 사이트(URL 자동 추출) · **누적/오늘/사이트 TOP 10 통계**를 한 번에 관리하고, **`상호작용 (한글 지원)`** 창으로 `한/영` 전환까지 깔끔하게 쓸 수 있어요.
+- **한 곳에서 편하게 관리 & 필터 스토어:** 상단 **`도구 → MuteAd 설정...`** 전용 다크 UI 창에서 **무서버 필터 스토어(원클릭 설치)** · 예외 사이트(URL 자동 추출) · **누적/오늘/사이트 TOP 10 통계** · **브라우저 기록/로그인 초기화** · **`번역 폴더 열기`**를 한 번에 관리하고, **`상호작용 (한글 지원)`** 창으로 `한/영` 전환까지 깔끔하게 쓸 수 있어요.
+- **조용한 업데이트 확인 & 꾸준한 관리:** OBS를 켜고 약 5초 뒤 **하루 1회 조용히 새 버전을 확인**(팝업 X, OFF 가능)해 4곳(`OBS 로그` · `도구` 메뉴 · `속성` 창 · 설정 배너)에 편하게 알려 주고, **`Dependabot` + 자동 테스트·수정 워크플로우**로 정기 의존성 업데이트까지 챙기고 있어요.
 - **안 쓸 땐 절전, 소리도 알아서 정리:** 화면에 안 보이면 알아서 쉬고, 여러 창을 켜도 소리가 겹쳐 울리지 않게 정리해 줘요. 따로 음량을 조절하고 싶을 때만 **`독립 오디오 사용` 체크박스 1개**만 켜면 끝!
 - **쉬운 설치·삭제 & 이중 라이선스:** **`MuteAd-windows-x64-setup.exe`** 간편 설치 프로그램(포터블 유저용 **`Uninstall-MuteAd.bat`** 포함)과 한국어·영어 UI/설명서를 모두 준비했고, OBS(`libobs`, `GPL-2.0+`) 호환을 정확히 지키기 위해 **`BlueOak-1.0.0 OR GPL-2.0-or-later`** 이중 라이선스로 공개했어요.
 - **[⬇️ 간편 설치 파일 다운로드 (`MuteAd-windows-x64-setup.exe`)](https://github.com/Bitgaram-vtuber/obs-mutead-browser/releases/latest/download/MuteAd-windows-x64-setup.exe)** · [포터블 (`MuteAd-windows-x64.zip`)](https://github.com/Bitgaram-vtuber/obs-mutead-browser/releases/latest/download/MuteAd-windows-x64.zip) · [릴리스 노트](https://github.com/Bitgaram-vtuber/obs-mutead-browser/releases/latest)
+
+---
+
+### 📡 [OpenMultistream](https://github.com/Bitgaram-vtuber/open-multistream)
+`개발 중` · `GPL-2.0 License` · `OBS 31+ 무료 다중 송출 플러그인`
+
+훌륭한 오픈소스 플러그인인 **[Aitum Multistream](https://github.com/Aitum/obs-aitum-multistream)**(Aitum / exeldro, `GPL-2.0`)을 기반으로, 국내외 스트리머분들이 바로 쓰기 좋게 **가벼운 인코더 공유 구조는 그대로 살리고** 아쉬웠던 편의 기능만 콕콕 채워 만들고 있는 독립 프로젝트예요.
+
+- **OBS 버튼 한 번으로 자동 동시 시작/종료 (`sync_with_main`):** 웹소켓 설정 없이 체크박스 하나만 켜면, OBS 기본 방송 시작/종료 버튼에 맞춰 여러 플랫폼이 함께 켜지고 꺼져요. *(기본값: `OFF`)*
+- **`4×4` 16개 플랫폼 지원:** 기존 7곳에 **`치지직` · `SOOP` · `포그덴` · `씨미` · `Bilibili Live` · `Rumble` · `niconico` · `TwitCasting` · `Instagram Live`** 9곳을 더했어요.
+- **기존 Aitum과 나란히 설치 가능:** 플러그인 ID와 설치 경로를 완전히 분리했고, 핵심 **10개 언어(`ko-KR` · `ja-JP` · `zh-TW` 포함)**와 외부 홍보/통신 없는 깔끔한 구성을 지향해요.
+- **원본 `Aitum Multistream` 존중 & 꾸준한 동기화:** 원본을 존중해 정직한 크레딧을 표기하고, 주 1회 원본 변경 사항을 자동 점검·동기화하는 워크플로우를 함께 준비하고 있어요.
 
 ---
 
