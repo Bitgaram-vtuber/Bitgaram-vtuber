@@ -41,7 +41,7 @@ AI랑 같이 만들었든 한 줄씩 직접 짰든, **쓰는 분 입장에서 �
 
 | 프로젝트 | 상태 | 라이선스 | 한 줄 소개 |
 | --- | --- | --- | --- |
-| **[MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)** | 공개 중 `v1.2.2` | `BlueOak-1.0.0 OR GPL-2.0-or-later` | 광고를 조용히 재우는 OBS 방송용 브라우저 |
+| **[MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)** | 공개 중 `v1.2.3` | `BlueOak-1.0.0 OR GPL-2.0-or-later` | 광고를 조용히 재우는 OBS 방송용 브라우저 |
 | **[OpenMultistream](https://github.com/Bitgaram-vtuber/open-multistream)** | 개발 중 | `GPL-2.0` | 16개 플랫폼·자동 동시 시작/종료 OBS 다중 송출 플러그인 |
 | **[Bitgaram WebDeck](https://github.com/Bitgaram-vtuber/Bitgaram-Webdeck)** | 공개 중 `v1.0` | `0BSD` | 폰·태블릿을 방송 리모컨으로 쓰는 무료 스트림덱 |
 | **[chzzk-donation-card](https://github.com/Bitgaram-vtuber/chzzk-donation-card)** | 공개 중 `v1.1.3` | `MIT` | 가볍게 떼어 쓰는 치지직 후원 알림 카드 디자인 |
@@ -52,7 +52,7 @@ AI랑 같이 만들었든 한 줄씩 직접 짰든, **쓰는 분 입장에서 �
 ---
 
 ### 🔇 [MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser)
-`공개 중 (v1.2.2)` · `BlueOak-1.0.0 OR GPL-2.0-or-later` · `OBS 33.x 광고 차단 브라우저`
+`공개 중 (v1.2.3)` · `BlueOak-1.0.0 OR GPL-2.0-or-later` · `OBS 33.x 광고 차단 브라우저`
 
 방송 프로그램(OBS)의 기본 웹 화면에는 광고 차단기를 깔 수 없어서, 웹페이지 띄우다 광고가 갑자기 뜨면 정말 아찔하잖아요. 2016년부터 꾸준히 나온 요청인데도 일반 사이트 광고를 두루 막아 주는 OBS용 도구가 사실상 없더라고요. 그래서 Windows에 이미 들어 있는 **Edge 화면 기능**에 **광고 차단 엔진**을 붙여 **기다리다 지쳐 직접 만든** 플러그인이에요.
 
